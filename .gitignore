@@ -1,8 +1,6 @@
-.idea/ 
-__pycache__/ 
-build/ 
-dist/ 
-*.spec 
-*.pyc 
-.venv/ 
-venv/ 
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+~$*
