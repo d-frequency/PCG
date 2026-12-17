@@ -50,7 +50,7 @@ pip install customtkinter
 ### Команды запуска
 1. Запуск графического интерфейса:
    ```bash
-   python main.py
+   python lab.py
    ```
 2. Запуск автоматических тестов:
    ```bash
